@@ -11,6 +11,8 @@
 
 ### Changed
 
+- Lint toolchain: eslint 10 and neostandard 0.14.1, with eslint-plugin-react-hooks 7, eslint-plugin-react-refresh 0.5
+  and typescript-eslint 8.74 (dev only, no code change).
 - **hds-style 0.5.1** (from 0.2.5, 2026-11-15, plan 121): the app's copy of the `@theme` colour map is replaced by
   `hds-style/css/tailwind-map.css`, which also brings the shared radii (`rounded` 1rem, `rounded-md` 0.75rem,
   `rounded-lg` 1rem; was 0.75rem / Tailwind defaults). Text in Inter (`font-sans` is Inter now), titles stay Inter
