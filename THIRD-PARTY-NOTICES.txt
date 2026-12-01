@@ -2,7 +2,7 @@ Third-party software in this build of the HDS Data Model Browser (17 packages)
 
 ================================================================================
 
-@pryv/delegation@3.19.0 (BSD-3-Clause)
+@pryv/delegation@3.21.0 (BSD-3-Clause)
 
 pryv lib-js licence (https://github.com/pryv/lib-js/blob/master/LICENSE), for the pryv and @pryv/* npm packages, which do not ship it.
 
@@ -37,7 +37,7 @@ SPDX-License-Identifier: BSD-3-Clause
 
 --------------------------------------------------------------------------------
 
-@pryv/encryption@3.19.0 (BSD-3-Clause)
+@pryv/encryption@3.21.0 (BSD-3-Clause)
 
 pryv lib-js licence (https://github.com/pryv/lib-js/blob/master/LICENSE), for the pryv and @pryv/* npm packages, which do not ship it.
 
@@ -72,7 +72,7 @@ SPDX-License-Identifier: BSD-3-Clause
 
 --------------------------------------------------------------------------------
 
-@pryv/monitor@3.19.0 (BSD-3-Clause)
+@pryv/monitor@3.21.0 (BSD-3-Clause)
 
 pryv lib-js licence (https://github.com/pryv/lib-js/blob/master/LICENSE), for the pryv and @pryv/* npm packages, which do not ship it.
 
@@ -107,7 +107,7 @@ SPDX-License-Identifier: BSD-3-Clause
 
 --------------------------------------------------------------------------------
 
-@pryv/socket.io@3.19.0 (BSD-3-Clause)
+@pryv/socket.io@3.21.0 (BSD-3-Clause)
 
 pryv lib-js licence (https://github.com/pryv/lib-js/blob/master/LICENSE), for the pryv and @pryv/* npm packages, which do not ship it.
 
@@ -328,7 +328,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-pryv@3.19.0 (BSD-3-Clause)
+pryv@3.21.0 (BSD-3-Clause)
 
 pryv lib-js licence (https://github.com/pryv/lib-js/blob/master/LICENSE), for the pryv and @pryv/* npm packages, which do not ship it.
 
