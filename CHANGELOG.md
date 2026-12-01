@@ -11,6 +11,10 @@
 
 ### Changed
 
+- **hds-forms-js 0.76.0 and hds-lib 2.98.0** (2026-12-01, B-2026-11-30-22): were `#0.33.1` and `#2.53.0`. hds-forms-js
+  takes hds-lib (≥ 2.92.0), hds-feminine-cycle-ui (≥ 0.18.0) and pdfjs-dist (^6.4.299) as peers since 0.42.0, so the
+  app pins them itself (`#0.21.1`, `6.4.299`), as hds-webapp does. No source change: `ItemSearchPicker` and
+  `repeatableLabel` keep their API.
 - Lint toolchain: eslint 10 and neostandard 0.14.1, with eslint-plugin-react-hooks 7, eslint-plugin-react-refresh 0.5
   and typescript-eslint 8.74 (dev only, no code change).
 - **hds-style 0.5.1** (from 0.2.5, 2026-11-15, plan 121): the app's copy of the `@theme` colour map is replaced by
