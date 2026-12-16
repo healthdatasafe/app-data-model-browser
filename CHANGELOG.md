@@ -11,6 +11,7 @@
 
 ### Changed
 
+- **Dependabot highs** (2026-12-16): ws 8.21.3 -> 8.23.3 (GHSA-37g9-w4hg-h9qr, via engine.io-client 6.6.9) and vite 5.4.21 -> 6.4.6 (dev, GHSA-587h-7wmj-h5pm); no source change.
 - **hds-forms-js 0.76.0 and hds-lib 2.98.0** (2026-12-01, B-2026-11-30-22): were `#0.33.1` and `#2.53.0`. hds-forms-js
   takes hds-lib (≥ 2.92.0), hds-feminine-cycle-ui (≥ 0.18.0) and pdfjs-dist (^6.4.299) as peers since 0.42.0, so the
   app pins them itself (`#0.21.1`, `6.4.299`), as hds-webapp does. No source change: `ItemSearchPicker` and
